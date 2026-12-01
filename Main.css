@@ -173,6 +173,30 @@ nav a:hover {
 }
 
 /* =========================
+   ABOUT SECTION
+========================= */
+
+section:not(#home) {
+    padding: 80px 10%;
+    min-height: 300px;
+}
+
+section:not(#home) h2 {
+    color: #00C878;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section:not(#home) p {
+    color: #CCCCCC;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
    CERTIFICATES SECTION
 ========================= */
 
