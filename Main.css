@@ -194,7 +194,17 @@ section:not(#home) p {
     text-align: center;
     margin-bottom: 15px;
 }
+/* =========================
+   SKILLS SECTION
+========================= */
 
+#Skills ul {
+    padding-left: 0;
+    list-style-position: inside;
+    color: #CCCCCC;
+    line-height: 2;
+    text-align: center;
+}
 
 /* =========================
    CERTIFICATES SECTION
