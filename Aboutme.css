@@ -56,6 +56,44 @@ body {
     margin-bottom: 18px;
     text-align: justify;
 }
+.about-buttons {
+    display: flex;
+    gap: 20px;
+    Margin-top: 35px;
+}
+
+.about-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button1 {
+    background-color: #00C878;
+    color: #080D0B;
+    border: 2px solid #00C878;
+}
+
+.button1:hover {
+    background-color: #39E69A;
+    box-shadow: 0 0 15px rgba(0, 200, 120, 0.4);
+}
+
+.button2 {
+    border: 1px solid #00C878;
+    color: #00C878;
+    border: 2px solid #00C878;
+}
+
+.button2:hover {
+    background-color: #00C878;
+    color: #080D0B;
+    box-shadow: 0 0 15px rgba(0, 200, 120, 0.4);
+}
 /* Image Styling */
 .about-image img {
     width: 350px;
