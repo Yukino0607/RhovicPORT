@@ -91,3 +91,42 @@ header {
     border-color: #00C878;
     box-shadow: 0 0 20px rgba(0, 200, 120, 0.2);
 }
+/* PROJECT IMAGE PLACEHOLDER */
+.project-image {
+    height: 190px;
+    background-color: #10271C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-placeholder {
+    font-size: 65px;
+    font-weight: bold;
+    color: #00C878;
+    opacity: 0.5;
+}
+
+/* PROJECT INFORMATION */
+.project-content {
+    padding: 25px;
+}
+
+.project-type {
+    color: #00C878;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.project-content h2 {
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.project-content p {
+    color: #CCCCCC;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
