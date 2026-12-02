@@ -129,3 +129,34 @@ footer {
     color: #888888;
     font-size: 14px;
 }
+
+/* WHEN THE WEB IS OPEND ON A MOBILE DEVICE */
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 50px 8%;
+    }
+
+    .about-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .about-text h2 {
+        font-size: 32px;
+    }
+
+    .about-image img {
+        width: 250px;
+        height: 300px;
+    }
+
+    .interest-container {
+        grid-template-columns: 1fr;
+    }
+
+    .interests-section,
+    .goals-section {
+        padding: 60px 8%;
+    }
+}
