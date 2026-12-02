@@ -59,7 +59,7 @@ body {
 .about-buttons {
     display: flex;
     gap: 20px;
-    Margin-top: 35px;
+    margin-top: 35px;
 }
 
 .about-buttons a {
