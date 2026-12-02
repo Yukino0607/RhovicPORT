@@ -145,3 +145,21 @@ header {
     border-radius: 5px;
     font-size: 12px;
 }
+/* PROJECT STATUS */
+.project-status {
+    display: inline-block;
+    color: #AAAAAA;
+    border: 1px solid #555555;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0B110E;
+    padding: 25px;
+    text-align: center;
+    color: #888888;
+    font-size: 14px;
+}
