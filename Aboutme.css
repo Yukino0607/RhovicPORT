@@ -65,3 +65,46 @@ body {
     border-radius: 30px;
     box-shadow: 0 0 20px rgba(0, 200, 120, 0.2);
 }
+
+/* INTEREST SECTION */
+.interests-section {  /*GENERAL STYLING FOR INTERESTS SECTION*/
+    padding: 80px 10%;
+    background-color: #0A1A0F;
+    text-align: center;
+}
+
+.interests-section h2,
+.goals-section h2 {  /*FOR THE HEADERS OF BOTH INTERESTS AND GOALS SECTIONS*/
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+.interest-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.interest-card {
+    background-color: transparent;
+    padding: 30px 25px;
+    border: 1px solid #164D35;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-8px);
+    border-color: #00C878;
+    box-shadow: 0 0 15px rgba(0, 200, 120, 0.2);
+}
+
+.interest-card h3 {
+    color: #00C878;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.interest-card p {
+    color: #CCCCCC;
+    line-height: 1.7;
+    font-size: 15px;
+}
