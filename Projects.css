@@ -71,3 +71,23 @@ header {
     font-size: 16px;
     line-height: 1.7;
 }
+/* PROJECT CARDS */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #0B110E;
+    border: 1px solid #164D35;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #00C878;
+    box-shadow: 0 0 20px rgba(0, 200, 120, 0.2);
+}
