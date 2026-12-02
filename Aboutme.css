@@ -10,3 +10,49 @@ body {
     background-color: #080D0B;
     color: white;
 }
+
+
+/* ABOUT ME SECTION */
+.about-section {
+    min-height: 85vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    width: 100%;
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.about-text h2 span,
+.interests-section h2 span,
+.goals-section h2 span {
+    color: #00C878;
+}
+
+.about-text h3 {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #00C878;
+}
+
+.about-text p {
+    color: #CCCCCC;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
