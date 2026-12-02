@@ -121,4 +121,11 @@ body {
     max-width: 800px;
     margin: auto;
 }
-
+/* FOOTER */
+footer {
+    background-color: #0B110E;
+    padding: 25px;
+    text-align: center;
+    color: #888888;
+    font-size: 14px;
+}
