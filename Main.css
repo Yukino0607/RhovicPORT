@@ -1,4 +1,3 @@
-
 /* =========================
    GENERAL SETTINGS
 ========================= */
@@ -194,6 +193,7 @@ section:not(#home) p {
     text-align: center;
     margin-bottom: 15px;
 }
+
 /* =========================
    SKILLS SECTION
 ========================= */
@@ -239,6 +239,17 @@ section:not(#home) p {
     border: 1px solid #00C878;
     border-radius: 10px;
     transition: 0.3s;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #101A14;
+    color: #888888;
 }
 
 /* HOVER EFFECT */
